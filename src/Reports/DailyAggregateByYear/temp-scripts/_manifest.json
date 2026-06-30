@@ -1,0 +1,22 @@
+[
+  {
+    "File": "DailyAggregateByYear_id1.CommonScript.cs",
+    "NodeId": "1",
+    "Attribute": "CommonScript"
+  },
+  {
+    "File": "DailyAggregateByYear_id1.GenerateScript.cs",
+    "NodeId": "1",
+    "Attribute": "GenerateScript"
+  },
+  {
+    "File": "logo_id24.GenerateScript.cs",
+    "NodeId": "24",
+    "Attribute": "GenerateScript"
+  },
+  {
+    "File": "reportTitle_id30.GenerateScript.cs",
+    "NodeId": "30",
+    "Attribute": "GenerateScript"
+  }
+]

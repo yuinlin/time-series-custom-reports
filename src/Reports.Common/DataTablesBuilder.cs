@@ -65,6 +65,7 @@ namespace Reports
             table.Columns.Add("Publish", typeof(object));
             table.Columns.Add("OutputFormat", typeof(string));
             table.Columns.Add("ReportInputInformation", typeof(string));
+            table.Columns.Add("CancellationToken", typeof(object));
 
             dataSet.Tables.Add(table);
 
@@ -76,6 +77,7 @@ namespace Reports
             row["Publish"] = _RunReportRequest.Publish;
             row["OutputFormat"] = _RunReportRequest.OutputFormat;
             row["ReportInputInformation"] = _Common.ReportInputInformation();
+            row["CancellationToken"] = _RunReportRequest.CancellationToken;
             table.Rows.Add(row);
         }
 
